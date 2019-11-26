@@ -26,6 +26,7 @@ Note: The created user will automatically have the role `User` assigned. Admins 
 * Method: POST
 * Route: `/users`
 * Data: username, email, firstname, lastname, bio, password
+
 `curl -X POST -H "Content-Type: application/json" -d '{"username": "hansueli", "email": "ueli@chaesubrot.ch", "firstname": "ueli", "lastname": "chaeser", "bio": "Data Science PHD in MIT", "password": "muchcreative"}' localhost:3000/users`
 
 * Reply:
@@ -37,6 +38,7 @@ Note: The created user will automatically have the role `User` assigned. Admins 
 * Method: POST
 * Route: `/session/login`
 * Data: login (username or email), password
+
 `curl -X POST -H "Content-Type: application/json" -d '{"login": "hansueli", "password": "muchcreative"}' localhost:3000/session/login`
 
 * Reply:
@@ -50,6 +52,7 @@ Note: The created user will automatically have the role `User` assigned. Admins 
 * Method: POST
 * Route: `/services`
 * Data: title, description, price, array of tags: [tag1, tag2, ..]
+
 `curl -X POST -H "Content-Type: application/json" -H "Authorization: Bearer _token_" -d '{"title": "niceservice", "description": "free ice cream throwers", "price": "2", "tags": ["cream", "morecream", "more"]}' localhost:3000/services`
 
 * Reply:
@@ -70,6 +73,7 @@ Note: The created user will automatically have the role `User` assigned. Admins 
 
 * Method: GET
 * Route: `/services/:id`
+
 `curl -X GET -H "Content-Type: application/json" localhost:3000/services/2`
 
 * Reply:
@@ -80,6 +84,7 @@ Note: The created user will automatically have the role `User` assigned. Admins 
 
 * Method: GET
 * Route: `/services/user/:id`
+
 `curl -X GET -H "Content-Type: application/json" localhost:3000/services/user/3`
 
 Reply:
@@ -91,6 +96,7 @@ Reply:
 * Method: PUT
 * Route: `/services/:id`
 * Data (Optional): title, description, price, array of tags: [tag1, tag2, ..]
+
 `curl -X PUT -H "Content-Type: application/json" -H "Authorization: Bearer _token_" -d '{"title": "niceservice", "description": "paid ice cream throwers", "price": "7500", "tags": ["huehue", "morecream", "more"]}' localhost:3000/services`
 
 * Reply:
