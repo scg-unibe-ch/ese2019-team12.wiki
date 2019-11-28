@@ -103,3 +103,25 @@ Reply:
 * Reply:
   - Success: Accepted (202)
   - Failure: Internal Server Error (500)
+
+## Event routes
+
+### Creating an event
+
+* Method: POST
+* Route: /events
+* Data: name, description, date (sqlite value)
+
+`curl -X POST -H "Content-Type: application/json" -H "Authorization: Bearer $token" -d '{"name": "projectx", "description": "learning period", "date": "2019-01-01 00:00:00+00:00"}' localhost:3000/events`
+
+### See all events
+
+* Method: GET
+* Route: /events
+
+`curl -X GET -H "Content-Type: application/json" -H "Authorization: Bearer $token" localhost:3000/events`
+
+### Add service to event :TODO
+
+* Method: PUT
+* 
