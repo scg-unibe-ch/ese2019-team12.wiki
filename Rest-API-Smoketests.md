@@ -8,9 +8,9 @@ The requests have the following form:
 ### Authentication
 If the route under test requires authentication, the following header has to be added:
 
-`curl -X METHOD -H "Content-Type: application/json" **-H "Authorization: Bearer _token_"** ...`
+`curl -X METHOD -H "Content-Type: application/json" **-H "Authorization: Bearer $token"** ...`
 
-where `_token_` must be a valid json web token.
+where `$token` must be a valid json web token.
 
 ### Data transmissions
 Data must be transmitted with JSONs:
@@ -53,7 +53,7 @@ Note: The created user will automatically have the role `User` assigned. Admins 
 * Route: `/services`
 * Data: title, description, price, array of tags: [tag1, tag2, ..]
 
-`curl -X POST -H "Content-Type: application/json" -H "Authorization: Bearer _token_" -d '{"title": "niceservice", "description": "free ice cream throwers", "price": "2", "tags": ["cream", "morecream", "more"]}' localhost:3000/services`
+`curl -X POST -H "Content-Type: application/json" -H "Authorization: Bearer $token" -d '{"title": "niceservice", "description": "free ice cream throwers", "price": "2", "tags": ["cream", "morecream", "more"]}' localhost:3000/services`
 
 * Reply:
   - Success: Created (201)
@@ -97,7 +97,7 @@ Reply:
 * Route: `/services/:id`
 * Data (Optional): title, description, price, array of tags: [tag1, tag2, ..]
 
-`curl -X PUT -H "Content-Type: application/json" -H "Authorization: Bearer _token_" -d '{"title": "niceservice", "description": "paid ice cream throwers", "price": "7500", "tags": ["huehue", "morecream", "more"]}' localhost:3000/services`
+`curl -X PUT -H "Content-Type: application/json" -H "Authorization: Bearer $token" -d '{"title": "niceservice", "description": "paid ice cream throwers", "price": "7500", "tags": ["huehue", "morecream", "more"]}' localhost:3000/services`
 
 * Reply:
   - Success: Accepted (202)
