@@ -63,6 +63,7 @@ Note: The created user will automatically have the role `User` assigned. Admins 
 
 * Method: GET
 * Route: `/services`
+
 `curl -X GET -H "Content-Type: application/json" localhost:3000/services`
 
 * Reply:
