@@ -121,7 +121,9 @@ Reply:
 
 `curl -X GET -H "Content-Type: application/json" -H "Authorization: Bearer $token" localhost:3000/events`
 
-### Add service to event :TODO
+### Update an event / add a service to event
 
 * Method: PUT
-* 
+* Route: /events/:id
+
+`curl -X PUT -H "Content-Type: application/json" -H "Authorization: Bearer $token" -d '{"name": "projectx", "description": "icecream festival", "services": [1, 2]}' localhost:3000/events/1`
