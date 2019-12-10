@@ -1,5 +1,6 @@
 ## General information
-Duration: 13 weeks
+We worked on this project for 13 weeks. Our progress differed lot during
+For more detailed information on the 
 
 ## Weeks 1-2
 
@@ -10,3 +11,4 @@ Duration: 13 weeks
 ## Weeks 9-11
 
 ## Weeks 12-13
+Especially in these last two weeks, we were very productive, as can be expected since the deadline of the project was 
