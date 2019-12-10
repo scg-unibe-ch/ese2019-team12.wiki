@@ -1,1 +1,1 @@
-Welcome to the ese2019-team12 wiki!
+Welcome to our Wiki! This Wiki contains all the information concerning our project ACARA.
