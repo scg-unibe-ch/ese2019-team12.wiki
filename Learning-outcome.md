@@ -1,15 +1,15 @@
-##General information
+## General information
 
-##Challenges we faced
+## Challenges we faced
 
-##How we initially planned our project
+## How we initially planned our project
 
-##How we eventually did it
+## How we eventually did it
 
-###What went well
+### What went well
 
-###€What didn't go that well
+### What didn't go that well
 
-##What we learned
+## What we learned
 
-##What we will do next time
+## What we will do next time
