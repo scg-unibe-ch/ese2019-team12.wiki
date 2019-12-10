@@ -24,7 +24,7 @@ Events serve mainly as organisational structures for the clients and hold no spe
 
 #### Contact
 
-Clients and service providers can 
+Clients and service providers can get into contact with each other via email. The email addresses can be viewed and accessed via the email button on the profile page.
 
 ## Walkthrough
 
@@ -110,7 +110,7 @@ To log out of the app, the user can click on the corresponding item in the side 
 
 
 
-## Additional notes
-
-We hope that the explanations above helped any readers to get familiar with the app. The interface is quite simple and intuitive, as our usability tests have shown.
+## Backend
+The documentation of the backend code can be found at backend/Documentation.
+You can view it by opening the index.html file with your browser.
 
